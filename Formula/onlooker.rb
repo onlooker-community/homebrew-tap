@@ -5,9 +5,9 @@
 class Onlooker < Formula
   desc "Push approved lessons from your machine to app.onlooker.dev"
   homepage "https://onlooker.dev"
-  url "https://github.com/onlooker-community/onlooker/releases/download/cli-v2.19.0/onlooker-2.19.0.tar.gz"
-  sha256 "51bec7fdc9833eacf99818075340b2ff213be861c2355a2b2ba3371ab48abad2"
-  version "2.19.0"
+  url "https://github.com/onlooker-community/onlooker/releases/download/cli-v2.20.0/onlooker-2.20.0.tar.gz"
+  sha256 "e587308ac1f6dce4cc9a2c5eeca6e042ed38545c085c68af4732da02994b47a7"
+  version "2.20.0"
   license "BlueOak-1.0.0"
 
   depends_on "node"
